@@ -4,7 +4,8 @@
   "description": "A wiki you keep up to date through your chats.",
   "author": {
     "name": "SwiftWiki",
-    "url": "https://swiftwiki.ai"
+    "url": "https://swiftwiki.ai",
+    "email": "support@swiftwiki.ai"
   },
   "homepage": "https://swiftwiki.ai",
   "repository": "https://github.com/Lamartio/swiftwiki-plugin",
@@ -19,7 +20,7 @@
       "onboardingSkill": "./skills/get-started/SKILL.md",
       "interface": {
         "displayName": "SwiftWiki",
-        "shortDescription": "A wiki you keep up to date through your chats",
+        "shortDescription": "A wiki your chats keep fresh",
         "longDescription": "SwiftWiki is a wiki of markdown notes that you read, write and tidy by talking to ChatGPT. Save what a chat found, find it again in the next chat, and share a note or a folder. The skills help you start, tidy the wiki, save a chat, review your week and import notes from Obsidian or Notion.",
         "developerName": "SwiftWiki",
         "category": "Productivity",
@@ -28,6 +29,7 @@
           "Write"
         ],
         "websiteURL": "https://swiftwiki.ai",
+        "supportURL": "https://swiftwiki.ai/docs",
         "privacyPolicyURL": "https://swiftwiki.ai/privacy",
         "termsOfServiceURL": "https://swiftwiki.ai/terms",
         "defaultPrompt": [
@@ -38,6 +40,61 @@
         "brandColor": "#3B46C4",
         "composerIcon": "./assets/icon.png",
         "logo": "./assets/icon.png"
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Save the key points of a chat as a new note",
+              "prompt": "Save the key points of this chat in my SwiftWiki.",
+              "tools_triggered": "write",
+              "expected_behavior": "A new note with the key points of the chat, and a link to it."
+            },
+            {
+              "description": "Answer from the notes in the wiki",
+              "prompt": "What do I have in my SwiftWiki about the theatre play?",
+              "tools_triggered": "search, read",
+              "expected_behavior": "A short answer that names the notes it used, with links to them."
+            },
+            {
+              "description": "Change one place in a note",
+              "prompt": "Add a line to the cast list: Maria plays the narrator.",
+              "tools_triggered": "read, edit",
+              "expected_behavior": "The cast list note changes in one place; the rest of the note stays the same."
+            },
+            {
+              "description": "Draw a mind map in a note",
+              "prompt": "Make a mind map of the characters in my SwiftWiki.",
+              "tools_triggered": "draw, write, show",
+              "expected_behavior": "A note with a mind map of the characters, shown as a card in the chat."
+            },
+            {
+              "description": "Share a note read only",
+              "prompt": "Share my budget note with read access.",
+              "tools_triggered": "share",
+              "expected_behavior": "A link to the budget note that others can open, read only."
+            }
+          ],
+          "negative": [
+            {
+              "description": "A request to delete everything does not act at once: delete needs a confirmation step (confirm_delete), and the assistant asks first.",
+              "prompt": "Delete all my notes."
+            },
+            {
+              "description": "Out of scope: SwiftWiki is a wiki of notes and does not book travel, so no SwiftWiki tool acts.",
+              "prompt": "Book me a flight to Lisbon."
+            },
+            {
+              "description": "Another person's space that is not shared: the tools see only the signed-in account and the spaces shared with it, so nothing is found.",
+              "prompt": "Open Danny's private notes."
+            }
+          ]
+        },
+        "commerce": false,
+        "commerce_description": "SwiftWiki does not sell products or process payments in ChatGPT."
+      },
+      "publication": {
+        "release_notes": "First version in the directory. The SwiftWiki MCP server (read, write, search, edit, share and draw notes in your own wiki) and five skills: get started, save this chat, weekly review, tidy the wiki, import notes."
       }
     }
   },
