@@ -30,7 +30,7 @@ Add the connector `https://swiftwiki.ai/mcp` in Claude, ChatGPT or Grok. The too
 - `skills/`: one folder with a `SKILL.md` for each skill.
 - `assets/`: the icon.
 
-This repo is a copy: each release of SwiftWiki writes it again.
+Each release of SwiftWiki writes its version into both `plugin.json` files here, with a tag.
 
 ## Licence
 
