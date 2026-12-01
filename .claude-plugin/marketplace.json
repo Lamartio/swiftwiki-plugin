@@ -1,0 +1,12 @@
+{
+  "name": "swiftwiki",
+  "description": "The SwiftWiki plugin for Claude Code",
+  "owner": { "name": "SwiftWiki", "url": "https://swiftwiki.ai" },
+  "plugins": [
+    {
+      "name": "swiftwiki",
+      "source": "./",
+      "description": "The SwiftWiki connector, and skills to get started, tidy the wiki, save a chat, review the week and import notes."
+    }
+  ]
+}

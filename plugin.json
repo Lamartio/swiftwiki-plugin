@@ -1,0 +1,45 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "swiftwiki",
+  "description": "A wiki you keep up to date through your chats.",
+  "author": {
+    "name": "SwiftWiki",
+    "url": "https://swiftwiki.ai"
+  },
+  "homepage": "https://swiftwiki.ai",
+  "repository": "https://github.com/Lamartio/swiftwiki-plugin",
+  "license": "MIT",
+  "keywords": [
+    "wiki",
+    "notes",
+    "knowledge base"
+  ],
+  "extensions": {
+    "com.openai": {
+      "onboardingSkill": "./skills/get-started/SKILL.md",
+      "interface": {
+        "displayName": "SwiftWiki",
+        "shortDescription": "A wiki you keep up to date through your chats",
+        "longDescription": "SwiftWiki is a wiki of markdown notes that you read, write and tidy by talking to ChatGPT. Save what a chat found, find it again in the next chat, and share a note or a folder. The skills help you start, tidy the wiki, save a chat, review your week and import notes from Obsidian or Notion.",
+        "developerName": "SwiftWiki",
+        "category": "Productivity",
+        "capabilities": [
+          "Read",
+          "Write"
+        ],
+        "websiteURL": "https://swiftwiki.ai",
+        "privacyPolicyURL": "https://swiftwiki.ai/privacy",
+        "termsOfServiceURL": "https://swiftwiki.ai/terms",
+        "defaultPrompt": [
+          "Save this chat in my SwiftWiki.",
+          "What changed in my SwiftWiki this week?",
+          "Tidy my SwiftWiki."
+        ],
+        "brandColor": "#3B46C4",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      }
+    }
+  },
+  "version": "0.69.0"
+}

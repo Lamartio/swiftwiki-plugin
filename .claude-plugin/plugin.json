@@ -1,0 +1,21 @@
+{
+  "name": "swiftwiki",
+  "displayName": "SwiftWiki",
+  "description": "A wiki you keep up to date through your chats: the SwiftWiki connector, and skills to get started, tidy the wiki, save a chat, review the week and import notes.",
+  "author": {
+    "name": "SwiftWiki",
+    "url": "https://swiftwiki.ai"
+  },
+  "homepage": "https://swiftwiki.ai",
+  "repository": "https://github.com/Lamartio/swiftwiki-plugin",
+  "license": "MIT",
+  "keywords": [
+    "wiki",
+    "notes",
+    "knowledge base",
+    "mcp"
+  ],
+  "privacyPolicyUrl": "https://swiftwiki.ai/privacy",
+  "termsOfServiceUrl": "https://swiftwiki.ai/terms",
+  "version": "0.69.0"
+}

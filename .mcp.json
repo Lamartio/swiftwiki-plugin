@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "swiftwiki": { "type": "http", "url": "https://swiftwiki.ai/mcp" }
+  }
+}
