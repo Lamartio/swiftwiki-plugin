@@ -1,10 +1,16 @@
 # SwiftWiki plugin
 
-[SwiftWiki](https://swiftwiki.ai) is a wiki you keep up to date through your chats. This plugin gives Claude, ChatGPT and Grok the SwiftWiki connector (`https://swiftwiki.ai/mcp`) and a few skills:
+[SwiftWiki](https://swiftwiki.ai) is a wiki you keep up to date through your chats. This plugin gives Claude, ChatGPT and Grok the SwiftWiki connector (`https://swiftwiki.ai/mcp`) and a few skills. In Claude they show in the `/` menu as `/swiftwiki:<skill>`:
 
 | Skill | What it does |
 |---|---|
+| `help` | What SwiftWiki can do, the commands, and answers to how-to questions |
 | `get-started` | Names your space and writes your first note with you |
+| `ask` | Answers a question only from your notes, with links, and says when the wiki does not know |
+| `catch-me-up` | Where a project or topic stands, what was decided, and what is open |
+| `capture` | Puts a thought, a task or a link in the wiki at once; a link becomes a note with its source |
+| `tool` | Makes or changes a tool of your own: a diary, a log, a list |
+| `draw` | Draws the chat or a note as a chart, a diagram, a timeline, a mind map or slides |
 | `tidy-the-wiki` | Finds notes with no description, notes nothing links to, duplicates and old index pages, and fixes them after you say yes |
 | `save-this-chat` | Saves what a chat found into notes, in the right places |
 | `weekly-review` | What changed this week, what was decided, and what is open |

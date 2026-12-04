@@ -6,7 +6,7 @@
     {
       "name": "swiftwiki",
       "source": "./",
-      "description": "The SwiftWiki connector, and skills to get started, tidy the wiki, save a chat, review the week and import notes."
+      "description": "The SwiftWiki connector, and skills to ask the wiki, catch up on a topic, capture a thought or a link, draw, make a tool of your own, save a chat, review the week, tidy the wiki and import notes."
     }
   ]
 }
