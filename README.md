@@ -28,7 +28,6 @@ Add the connector `https://swiftwiki.ai/mcp` in Claude, ChatGPT or Grok. The too
 - `.claude-plugin/plugin.json`, `.claude-plugin/marketplace.json` and `.mcp.json`: the plugin and the marketplace for Claude.
 - `plugin.json` and `mcp.json`: the same plugin in the Agent Plugins format, for ChatGPT and Codex. The ChatGPT ZIP adds the OAuth sign-in to `mcp.json`; the copy here has none, as the Claude directory refuses it.
 - `skills/`: one folder with a `SKILL.md` for each skill.
-- `assets/`: the icon.
 
 Each release of SwiftWiki writes its version into both `plugin.json` files here, with a tag.
 
