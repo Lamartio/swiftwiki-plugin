@@ -3,12 +3,7 @@
   "mcpServers": {
     "swiftwiki": {
       "type": "streamable-http",
-      "url": "https://swiftwiki.ai/mcp",
-      "extensions": {
-        "com.openai": {
-          "auth": { "type": "oauth", "client": { "mode": "dcr" } }
-        }
-      }
+      "url": "https://swiftwiki.ai/mcp"
     }
   }
 }
