@@ -1,12 +1,12 @@
 ---
 name: draw
-description: Draw the chat or a note in SwiftWiki as a chart, a diagram, a timeline, a mind map or slides, save it in a note and show it. Use when the user says "draw this", "make a diagram of", "chart this" or "make slides of".
+description: Draw the chat or a note in SwiftWiki as a chart, a diagram, a timeline or a mind map, save it in a note and show it. Use when the user says "draw this", "make a diagram of" or "chart this". For slides, use the skill slides.
 ---
 
 # Draw
 
 1. Find what to draw: the chat, a note the user names (`read` it), or numbers in a table.
-2. Pick the kind, unless the user named one: numbers make a chart, dates a timeline, ideas a mind map, a talk slides. Steps or parts make a diagram; pick the diagram that fits:
+2. Pick the kind, unless the user named one: numbers make a chart, dates a timeline, ideas a mind map. For a talk or slides, use the skill slides. Steps or parts make a diagram; pick the diagram that fits:
    - steps with questions: a flowchart
    - steps by who does them: a process with lanes (swimlane)
    - people and who they report to: an org chart; other things in levels: a tree

@@ -10,7 +10,8 @@
 | `catch-me-up` | Where a project or topic stands, what was decided, and what is open |
 | `capture` | Puts a thought, a task or a link in the wiki at once; a link becomes a note with its source |
 | `tool` | Makes or changes a tool of your own: a diary, a log, a list |
-| `draw` | Draws the chat or a note as a chart, a diagram, a timeline, a mind map or slides |
+| `draw` | Draws the chat or a note as a chart, a diagram, a timeline or a mind map |
+| `slides` | Makes a presentation from the chat or your notes, with speaker notes |
 | `tidy-the-wiki` | Finds notes with no description, notes nothing links to, duplicates and old index pages, and fixes them after you say yes |
 | `save-this-chat` | Saves what a chat found into notes, in the right places |
 | `weekly-review` | What changed this week, what was decided, and what is open |
