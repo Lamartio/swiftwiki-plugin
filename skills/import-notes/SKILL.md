@@ -16,7 +16,7 @@ Ask in which folder the notes go, for example "obsidian" or "notion". Only the o
 ## 2. Dry run
 
 1. Call `import` with that folder. It gives a link for one upload.
-2. The archive goes to that link with an HTTP PUT. If you can run code and have the file, upload it. Else give the user the link, an https URL of the form `https://swiftwiki.ai/api/transfer/...`, and the command `curl -T vault.zip "https://swiftwiki.ai/api/transfer/..."` with that exact link in place of the dots.
+2. Give the user that link. They upload the archive to it themselves (an HTTP PUT of the zip to their own space). It works once, and only for this import.
 3. The answer of the upload is a dry run report. Nothing has changed yet.
 4. Tell the user what the report says: how many notes and files, and each conflict. For a conflict, `import_diff` shows both texts.
 

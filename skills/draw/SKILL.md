@@ -14,7 +14,7 @@ description: Draw the chat or a note in SwiftWiki as a chart, a diagram, a timel
    - tasks with lengths and an order: a PERT chart (work out the critical path)
    - tables and their keys: a data model
    - who sends what to whom, in order: a sequence
-3. Call `draw`. Its result has the guide, with a template for each of these diagrams: start from the template and follow the guide for the block.
+3. Call `draw`. Its result is a format reference: the syntax of the block, and a template for each of these diagrams. Start from the template that fits.
 4. Put the block in a note. When the drawing is about a note, add it to that note with `edit`, under a heading that says what it shows. Else `write` a new note in the folder of the topic, with a one-line description.
 5. `show` the place, so the user sees the drawing.
 6. Ask if anything should change. Change the block with `edit`, and `show` it again.
